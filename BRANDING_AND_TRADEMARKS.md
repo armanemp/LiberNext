@@ -29,6 +29,22 @@ Search and review:
 - DPMAregister: https://www.dpma.de/recherchieren/datenbanken/dpmaregister
 - WIPO Global Brand Database: https://www.wipo.int/en/web/global-brand-database
 
+
+## Concrete inherited branding found in this fork
+
+The current source tree still contains the following upstream-branded material:
+
+- `media/graphics/branding/libernt-banner.png`
+- `media/graphics/branding/libernt-logo.png`
+- `media/graphics/branding/libernt-mark.svg`
+- `media/graphics/branding/LICENSE.md`, which states that these assets are all rights reserved and may only be used as the upstream policy permits
+- `base/setup/libernt/res/libernt.ico` and `base/setup/libernt/res/watermark.bmp`, referenced by the setup resource script and requiring separate provenance/permission verification
+- The current README embeds the LiberNT banner and links to the upstream LiberNT releases, build status, sponsor page, Discord and Matrix community.
+
+These items are **not cleared for a LiberNext-branded modified distribution**. Do not copy them into new artwork or ship them in a LiberNext image. Before removing or replacing setup resources, trace every resource identifier and runtime use so that the build remains correct. Keep original upstream attribution and source history intact.
+
+The build configuration also still uses upstream product identifiers and filenames (for example, the setup executable and image names). A complete product rebrand must be a separate, tested engineering change; it must not rewrite source copyright notices, upstream component names or provenance records.
+
 ## No legal warranty
 
 This document records project controls, not a legal opinion. Do not claim that the name is available, registered, owned or risk-free until the relevant searches and counsel review are complete.
